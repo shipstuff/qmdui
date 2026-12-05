@@ -584,7 +584,7 @@ class Tools:
             "POST",
             "/api/documents/get",
             __user__,
-            {"path": path, "fromLine": from_line, "maxLines": max_lines},
+            {key: value for key, value in {"path": path, "fromLine": from_line, "maxLines": max_lines}.items() if value is not None},
             timeout=120,
         )
 
