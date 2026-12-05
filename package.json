@@ -19,7 +19,7 @@
     "smoke:local": "node scripts/smoke-local.mjs"
   },
   "dependencies": {
-    "@tobilu/qmd": "^2.1.0",
+    "@tobilu/qmd": "2.9.0",
     "cors": "^2.8.5",
     "express": "^5.2.1",
     "fast-glob": "^3.3.3",
